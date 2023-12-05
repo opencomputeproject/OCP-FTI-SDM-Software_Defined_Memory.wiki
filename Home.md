@@ -19,7 +19,7 @@ At the end of 2020, the Symposium and Foundation leaders decided it was time to 
 
 ### Workstream Lead
 
-* [Manoj Wadekar](mailto:mwadekar@fb.com) (Facebook)
+* [Manoj Wadekar](mailto:manoj.wadekar@ocproject.net) (Independent)
 
 ### Get Involved
 
